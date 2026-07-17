@@ -1,0 +1,7 @@
+{
+  "name": "Chillox - Premium Burger & Grill",
+  "description": "An elegant 5-page restaurant application for Chillox, featuring a full digital menu, order placement, authentication, and AI-powered food recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
