@@ -1,5 +1,6 @@
 
 import { Category, MenuItem } from '../types';
+import truffleSmasher from '../assets/truffle-smasher.png';
 
 export const MENU_DATA: MenuItem[] = [
   // Combos
@@ -12,7 +13,15 @@ export const MENU_DATA: MenuItem[] = [
   { id: 'b4', category: Category.BURGERS, name: 'Beef/Chicken Cheese Blast', price: 425, description: '2x melted cheese inside & double sliced beef/chicken patty', image: 'https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&q=80&w=1000' },
 
   // Smashers (Using high quality images)
-  { id: 's1', category: Category.SMASHERS, name: 'Truffle Smasher', price: 395, description: '120gm aged beef patty, truffle sauce, pickles, sautéed onions', image: 'https://images.unsplash.com/photo-1550317144-653247335d8d?auto=format&fit=crop&q=80&w=1000', isPopular: true },
+  {
+  id: 's1',
+  category: Category.SMASHERS,
+  name: 'Truffle Smasher',
+  price: 395,
+  description: '120gm aged beef patty, truffle sauce, pickles, sautéed onions',
+  image: truffleSmasher,
+  isPopular: true
+},
   { id: 's2', category: Category.SMASHERS, name: 'Shiitake Mushroom Smasher', price: 495, description: '120gm aged beef patty, shiitake mushrooms, cheese', image: 'https://images.unsplash.com/photo-1512152272829-e3139592d56f?auto=format&fit=crop&q=80&w=1000' },
 
   // Sides
